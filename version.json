@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.9",
+  "versionCode": 20,
+  "versionName": "3.8",
   "downloadUrl": "https://github.com/l3518856135-del/jump-assistant/raw/main/jump-v38.apk",
-  "notes": "更新提示测试版"
+  "notes": "修复更新提醒不弹窗的问题，并保留下一块识别修复。请手动下载覆盖安装一次，之后更新会自动提醒。"
 }
